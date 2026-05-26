@@ -1,0 +1,89 @@
+@import url("https://fonts.cdnfonts.com/css/cursed-timer-ulil");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  background-image: url("https://img.magnific.com/free-photo/basketball-sport-environment-filed_23-2151891704.jpg?semt=ais_hybrid&w=740&q=80");
+}
+
+#main {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin: 0 0 2rem 0;
+}
+
+h2 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+#screen {
+  background-color: #1b244a;
+  text-align: center;
+  width: 600px;
+  padding: 2rem 0 0 0;
+}
+
+#message-el {
+  color: white;
+  font-size: 1.5rem;
+  padding: 10px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.scoreBox {
+  background-color: #080001;
+  height: 150px;
+  width: 200px;
+  color: #f94f6d;
+  font-family: "Cursed Timer ULiL";
+  font-size: 6.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.increment-btn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.btn {
+  background-color: transparent;
+  border: 2px solid #9aaad8;
+  color: #9aaad8;
+  font-family: "cursed timer ulil";
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  border: 2px solid greenyellow;
+}
+
+#message-el {
+  color: white;
+  font-size: 1.5rem;
+  padding: 40px;
+}
